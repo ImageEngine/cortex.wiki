@@ -2,27 +2,27 @@
 
 Cortex is built using the SCons build tool. We've intentionally not used the common autotools standard as in our experience it doesn't work well for building software in a vfx facility, where software must often be installed centrally and with specific naming conventions. We aim to make the build process work out of the box for local installs on machines with locally installed dependencies, but flexible enough to work successfully for any facility.
 
-If you encounter problems with this process please raise them on the [http://groups.google.com/group/cortexdev cortex developers list].
+If you encounter problems with this process please raise them on the [cortex developers list](http://groups.google.com/group/cortexdev).
 
 ## Prerequisites
  
 If the SCons build tool is not available on your system it should be downloaded and installed from http://www.scons.org. You will need at least version 0.97.
 
-You will also need the [http://www.openexr.org OpenEXR], [http://www.boost.org boost], and [http://www.threadingbuildingblocks.org tbb] libraries. Internally at Image Engine we currently use OpenEXR 1.6.1, boost 1.42.0, and tbb 2.2.
+You will also need the [OpenEXR](http://www.openexr.org), [boots](http://www.boost.org), and [tbb](http://www.threadingbuildingblocks.org) libraries. Internally at Image Engine we currently use OpenEXR 1.6.1, boost 1.42.0, and tbb 2.2.
 
 Finally, you'll need at least Python version 2.4. This is preinstalled on many systems, but you may wish to download and install a version from http://www.python.org/download. Image Engine is currently using both Python 2.5 and 2.6.
 
-Many vfx software packages use specific versions of these libraries internally. It is critical to use the same versions as the application you're imbedding Cortex into. We try to maintain a [BuildingMatrix] of dependencies that have been tested in production environments. If in doubt about version compatibility, check this matrix for results that have proven successful.
+Many vfx software packages use specific versions of these libraries internally. It is critical to use the same versions as the application you're imbedding Cortex into. We try to maintain a [[BuildingMatrix]] of dependencies that have been tested in production environments. If in doubt about version compatibility, check this matrix for results that have proven successful.
 
 ## Optional Prerequisites
 
-If you don't already have them, you may wish to download and install the [http://www.ijg.org/ JPEG] and [http://www.libtiff.org/ TIFF] libraries, to add further image format support.
+If you don't already have them, you may wish to download and install the [JPEG](http://www.ijg.org) and [TIFF](http://www.libtiff.org/) libraries, to add further image format support.
 
-To generate the documentation you'll also need a recent version of [http://www.doxygen.org Doxygen].
+To generate the documentation you'll also need a recent version of [Doxygen](http://www.doxygen.org Doxygen).
 
 ## Building
  
-Source code packages are available from the downloads section. Alternatively, the latest development code can be obtained from [http://code.google.com/p/cortex-vfx/source subversion].
+Source code packages are available from the downloads section. Alternatively, the latest development code can be obtained from [github](http://github/ImageEngine/cortex).
 
 Assuming vanilla installs of all the dependencies in the default locations, you should simply be able to issue the following command to build the library and python module : 
 

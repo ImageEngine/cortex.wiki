@@ -1,4 +1,3 @@
-
 ## Overview
 
 Cortex is built using the SCons build tool. We've intentionally not used the common autotools standard as in our experience it doesn't work well for building software in a vfx facility, where software must often be installed centrally and with specific naming conventions. We aim to make the build process work out of the box for local installs on machines with locally installed dependencies, but flexible enough to work successfully for any facility.
@@ -27,23 +26,23 @@ Source code packages are available from the downloads section. Alternatively, th
 
 Assuming vanilla installs of all the dependencies in the default locations, you should simply be able to issue the following command to build the library and python module : 
 
-*scons*
+ **scons**
 
 If your libraries are installed in nonstandard locations you may need to add a few command line options to specify those locations. A list of available options with help is obtained with the following command :
 
-*scons --help*
+ **scons --help**
 
 For example on my mac I install libraries to /opt/local, and therefore need something like the following :
 
-*scons BOOST_INCLUDE_PATH=/opt/local/include/boost-1_34_1 OPENEXR_INCLUDE_PATH=/opt/local/include/OpenEXR LIBPATH=/opt/local/lib*
+ **scons BOOST_INCLUDE_PATH=/opt/local/include/boost-1_34_1 OPENEXR_INCLUDE_PATH=/opt/local/include/OpenEXR LIBPATH=/opt/local/lib**
 
 Obviously it's painful to specify these options every time you run a build, so they can be saved to file using with an extra option :
 
-*SAVE_OPTIONS=optionsFileName*
+ **SAVE_OPTIONS=optionsFileName**
 
 And loaded again with the following option :
 
-*OPTIONS=optionsFileName*
+ **OPTIONS=optionsFileName**
 
 In this latter case you can still specify further options on the command line in order to override the file contents. Furthermore, the options file can contain any executable python code, so you could edit it to import site specific modules that automatically obtain information about software installation locations etc. A somewhat complex example of such a file can be found in config/ie/options.
 
@@ -51,7 +50,7 @@ In this latter case you can still specify further options on the command line in
 
 The following command runs the unit tests :
 
-*scons test*
+ **scons test**
 
 Note that if you used any extra command line options in the building phase you will need to add them here too - this is where the options save/load described above comes in handy.
 
@@ -59,12 +58,12 @@ The test results will be logged in test/$MODULENAME/results.txt.
 
 To build the documentation the following should suffice, regardless of whether you used additional flags to build and test or not :
 
-*scons doc*
+ **scons doc**
 
 ## Installing
 
 Installation is simply a case of issuing the following command :
 
-*scons install*
+ **scons install**
 
 For peace of mind the -n command line flag can be used to display the install actions without actually executing them. This comes in handy when figuring out the command line options to specify the installation names and locations.

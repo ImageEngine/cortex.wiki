@@ -2,7 +2,7 @@
 
 In Cortex, the *IECoreMaya.FileDialog* class provides an alternative to *maya.cmds.fileDialog*. More details here:
 
-[IECoreMaya.FileDialog](http://opensource.image-engine.com/doc/cortex-7.2.2/classIECoreMaya_1_1FileDialog_1_1FileDialog.html#_details)
+[IECoreMaya.FileDialog](http://opensource.image-engine.com/doc/cortex-7.7.2/classIECoreMaya_1_1FileDialog_1_1FileDialog.html#_details)
 
 [IECoreMaya.FileBrowser](http://opensource.image-engine.com/doc/cortex-7.7.2/classIECoreMaya_1_1FileBrowser_1_1FileBrowser.html#_details) 
 

@@ -22,7 +22,7 @@ To generate the documentation you'll also need a recent version of [Doxygen](htt
 
 ## Building
  
-Source code packages are available from the downloads section. Alternatively, the latest development code can be obtained from [github](http://github/ImageEngine/cortex).
+Source code packages are available from the downloads section. Alternatively, the latest development code can be obtained from [github](https://github/ImageEngine/cortex).
 
 Assuming vanilla installs of all the dependencies in the default locations, you should simply be able to issue the following command to build the library and python module : 
 

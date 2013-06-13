@@ -1,12 +1,10 @@
-
 This example pulls together the MeshExportExample and the VertCacheExample by using the resulting files to render animation from within a procedural.
 
 ### The Procedural
 
 This code implements the procedural. It should be saved in a file called vertCacheProcedural.py.
 
-```
-
+```python
 from __future__ import with_statement
 
 import os

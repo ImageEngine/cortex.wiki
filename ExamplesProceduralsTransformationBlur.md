@@ -1,4 +1,3 @@
-
 ## Transformation Blur
 
 This cookbook example injects multiple transformation matrices at different time samples. These transforms move a single geometry over time, causing transformation motion blur. 
@@ -9,7 +8,7 @@ _opengl_
 ![320px-Cookbook_transformBlur.jpg](images/320px-Cookbook_transformBlur.jpg)
 _renderman_
 
-Motion blur is defined in a very similar fashion to !RenderMan. First we call `motionBegin()` with a list of time samples. You can have as many motion samples as your renderer will allow. For each time sample we then inject a transformation matrix. We finish by calling `motionEnd()`. Remember not to inject anything but transformation matrices (one per sample) between `motionBegin()` and `motionEnd()`. Be sure not to mix up deformation blur and transformation blur samples between the same `motionBegin()` and `motionEnd()` statements. 
+Motion blur is defined in a very similar fashion to RenderMan. First we call `motionBegin()` with a list of time samples. You can have as many motion samples as your renderer will allow. For each time sample we then inject a transformation matrix. We finish by calling `motionEnd()`. Remember not to inject anything but transformation matrices (one per sample) between `motionBegin()` and `motionEnd()`. Be sure not to mix up deformation blur and transformation blur samples between the same `motionBegin()` and `motionEnd()` statements. 
 
 In general the code will look like: 
 ```python

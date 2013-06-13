@@ -1,5 +1,4 @@
-
-Exporting meshes from maya into the custom cortex format is pretty straightforward. See how it can be used in ExamplesProceduralsAnimatedMesh .
+Exporting meshes from maya into the custom cortex format is pretty straightforward. See how it can be used in [[ExamplesProceduralsAnimatedMesh]].
 
 ```python
 import os

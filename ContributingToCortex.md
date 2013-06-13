@@ -16,14 +16,16 @@ Discuss the bug in the [cortexdev group](http://groups.google.com/group/cortexde
 
   * Once a bug has been identified, use the Issue Tracker to log it. 
   * Where possible, submit a Python unit test case that exercises the bug. Name the test file IssueXXXXXTest.py where XXXXX is the Issue ID. Attach the file to the Issue, and a Project Member will integrate it with the test suite.
-  * If you also wish to submit a patch which fixes the bug, please see below.
+  * If you also wish to submit a pull request which fixes the bug, please see below.
 
-### Patches
+### Pull Requests
 
-Any new major functionality should be first be discussed in the [cortexdev group](http://groups.google.com/group/cortexdev), to ensure that it fits within the spirit of the Cortex project. All patches will be considered for inclusion, but you stand a better chance if following the guidelines:
+To submit a contribution just make a [GitHub pull request](https://help.github.com/articles/using-pull-requests) in the usual way.
+
+ Any new major functionality should be first be discussed in the [cortexdev group](http://groups.google.com/group/cortexdev), to ensure that it fits within the spirit of the Cortex project. All pull requests will be considered for inclusion, but you stand a better chance if following the guidelines:
 
   * Do not introduce any new unnecessary dependencies (we already link to Boost, OpenEXR, Free Type, libtiff, libjpeg, Python, Maya, Nuke, OpenGL, etc, etc!)
-  * Keep different features, bug fixes, etc, in separate patches. 
+  * Keep different features, bug fixes, etc, in separate pull requests. 
   * Please try and follow the coding style already present in the code base, most notably :
     * Use tabs for indentation, not spaces.
     * Do not assume the width of a tab character, so in some cases it may even be necessary to use a combination of tabs (for indent) and spaces (for formatting) on the same line.
@@ -34,11 +36,5 @@ Any new major functionality should be first be discussed in the [cortexdev group
   * Try not to disturb any surrounding code unnecessarily.
   * Keep changes to formatting in separate patches to new code.
   * Where applicable, please submit a unit test to exercise the functionality of your patch, ensuring that all tests pass against a recently updated trunk.
-  * State which platforms your patch has been tested successfully on. Don't worry if only one platform is available to you, as we can run tests internally on multiple platforms.
-  * For optmisations, please try to measure and quantify the performance benefits.
-
-To submit a patch :
-
-  * Open a Issue for it using the Issue Tracker, describing the purpose of the patch as much as possible.
-  * From the root directory (where the SConstruct file resides), run "svn diff > XXXXX.patch" where "XXXXX" is the numeric Issue ID.
-  * Attach the patch file to the Issue.
+  * State which platforms your code has been tested successfully on. Don't worry if only one platform is available to you, as we can run tests internally on multiple platforms.
+  * For optimisations, please try to measure and quantify the performance benefits.

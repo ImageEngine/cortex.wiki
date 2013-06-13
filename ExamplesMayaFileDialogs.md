@@ -1,11 +1,10 @@
-
 ## Introduction
 
 In Cortex, the *IECoreMaya.FileDialog* class provides an alternative to *maya.cmds.fileDialog*. More details here:
 
-[http://opensource.image-engine.com/doc/cortex-5.22.0/classIECoreMaya_1_1FileDialog_1_1FileDialog.html#_details IECoreMaya.FileDialog]
+[IECoreMaya.FileDialog](http://opensource.image-engine.com/doc/cortex-7.2.2/classIECoreMaya_1_1FileDialog_1_1FileDialog.html#_details)
 
-[http://opensource.image-engine.com/doc/cortex-5.22.0/classIECoreMaya_1_1FileBrowser_1_1FileBrowser.html#_details IECoreMaya.FileBrowser]
+[IECoreMaya.FileBrowser](http://opensource.image-engine.com/doc/cortex-7.7.2/classIECoreMaya_1_1FileBrowser_1_1FileBrowser.html#_details) 
 
 Here's a really quick example of how to pop up a dialog box from the right-click Parameter menu, 
 that asks the user where to save the value for the parameter, enforcing that they specify the extension '.cob'.

@@ -24,7 +24,7 @@ Note that in reality, each of those dictionaries is a CompoundObject.
 Some userData is generic (although it may only be currently used in specific libraries), while other userData is application specific, in which case the first key should always be the application name (see the Maya section).
 
 ## General
-```python
+```none
 ["updateCount"] --> IntData - Hacky hint at how many times the parameter value has changed
 ["acceptsMotionSamples"] --> BoolData - Causes the DelightProceduralCacheCmd to provide 1 value per time sample, stored in an ObjectVector when putting procedurals in ribs
 ["parser"]["flagless"] --> StringVectorData - flagless parameters are parsed in the order they are specified in the data element
@@ -68,7 +68,7 @@ Some userData is generic (although it may only be currently used in specific lib
 ```
 ## Specific
 Manipulators
-```python
+```none
 ["UI"]["manipTypeHint"] --> StringData - Sets the manipulatorTypeHint
 ["UI"]["manipLabel"] --> StringData - Draws this label underneath the constraint switch
 ["UI"]["box3ManipSpace"] --> StringData - Defines the space of the Box manipulator. Valid values are "world" or "object"
@@ -77,7 +77,7 @@ Manipulators
 ```
 
 ## Maya Specific
-```python
+```none
 ["maya"]["keyable"] --> BoolData - Is the parameter keyable?
 ["maya"]["channelBox"] --> BoolData - Should the parameter be in the channel box?
 ["maya"]["defaultConnection"] --> StringData - the default connection for this parameter plug (i.e. "time1.outTime" )
@@ -90,6 +90,6 @@ Manipulators
 ```
 
 ## Nuke Specific
-```python
+```none
 ["nuke"]["defaultExpression"] --> StringData - the default expression for this parameter's knob
 ```

@@ -1,4 +1,3 @@
-
 ![examples/shadedHairExample.jpg](images/examples/shadedHairExample.jpg)
 
 ![examples/basicHairExampleAE.png](images/examples/basicHairExampleAE.png)
@@ -17,7 +16,7 @@ You may need to download:
 
  * http://johanneskopf.de/publications/blue_noise/tilesets/tileset_2048.dat
 
-and set *$CORTEX_POINTDISTRIBUTION_TILESET* accordingly, if you haven't already one so.
+and set **$CORTEX_POINTDISTRIBUTION_TILESET** accordingly, if you haven't already one so.
 
 ## Code
 
@@ -542,8 +541,8 @@ Click on the layer icon for more options.
 
 If you want to experiment writing your own, you simply need the 
 
-```python
+```none
 className/className-version.py
 ```
 
-structure witin the HAIR_MODIFIER_PATHS for the ClassLoader to pick up your new classes. This is cached, so if you dont see them right away, try restarting maya.
+structure witin the **HAIR_MODIFIER_PATHS** for the ClassLoader to pick up your new classes. This is cached, so if you dont see them right away, try restarting maya.

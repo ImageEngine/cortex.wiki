@@ -356,23 +356,23 @@ fp = IECoreMaya.FnProceduralHolder( p )
 fp.setParameterised( ShadedHairExample() )
 ```
 
-Create a Maya Point light, and turn on lighting with the *7* key.
+Create a Maya Point light, and turn on lighting with the **7** key.
 
-You can also connect the *wordMesh* output of any mesh of your choosing to the 
-*parm_mesh* attribute on the procedural, to grow hair on things other than the very exciting plane.
+You can also connect the **wordMesh** output of any mesh of your choosing to the 
+**parm_mesh** attribute on the procedural, to grow hair on things other than the very exciting plane.
 
 ### Modifiers
 
-This example also demonstrates the use of a \see IECore.ClassVectorParameter, and the \see IECore.ClassLoader to maintain a list of 'modifiers' that can be added at will. This example provides basic 'frizz' and 'gravity' modifiers.
+This example also demonstrates the use of a IECore.ClassVectorParameter, and the IECore.ClassLoader to maintain a list of 'modifiers' that can be added at will. This example provides basic 'frizz' and 'gravity' modifiers.
 
 You may notice in the "modifiers" parameter definition in the code, it tells the ClassLoader maintained by the parameter to use the following search path:
 
-*HAIR_MODIFIER_PATHS*
+**HAIR_MODIFIER_PATHS**
   
 In order to experiment with this feature, you need to make a directory somewhere on your file system, and set this envVar to point to it.
 In tcsh, this is done with:
 
- setenv HAIR_MODIFIER_PATHS /test/hairExample/modifiers
+`setenv HAIR_MODIFIER_PATHS /test/hairExample/modifiers`
  
 Then create the following structure inside this directory:
 

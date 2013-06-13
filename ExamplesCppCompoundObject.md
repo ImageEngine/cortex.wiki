@@ -1,8 +1,8 @@
 ## Overview
 
-This example creates a !CompoundObject, assigns some data to it and then saves the object to disk as an attribute cache. 
+This example creates a CompoundObject, assigns some data to it and then saves the object to disk as an attribute cache. 
 
-Provided the data contained within a !CompoundObject is interpolatable itself, then using an !InterpolatedCache object to read the object back in will give the expected, interpolated, !CompoundObject. 
+Provided the data contained within a CompoundObject is interpolatable itself, then using an InterpolatedCache object to read the object back in will give the expected, interpolated, CompoundObject. 
 
 ## Code
 ```python

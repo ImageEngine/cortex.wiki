@@ -4,7 +4,7 @@ This simple class demonstrates the C++ coding conventions for Cortex. If this cl
 
 ## Include files (.h and .inl)
 
-```python
+```c++
 // License with appropriate Copyright date range and contributor credits
 
 
@@ -86,7 +86,7 @@ class Logging
 
 ## Source files (.cpp)
 
-```python
+```c++
 // License with appropriate Copyright date range and contributor credits
 
 // #include system headers using < >

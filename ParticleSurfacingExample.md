@@ -5,7 +5,7 @@ In production, particle caches are read from disk using a Particle Reader and th
 
 As of Cortex 4.1.0 there are particle readers for Cortex Points Primitives (.cob), Maya (.pdc), Renderman (.ptc), Maya nParticles (.mc), and Houdini (.bgeo).
 
-```
+```python
 import os
 
 import IECore

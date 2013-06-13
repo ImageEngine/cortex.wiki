@@ -166,7 +166,7 @@ class vertCacheProcedural( IECore.ParameterisedProcedural ) :
 
 You can see test the procedural in maya quite easily using the following code to create a node to hold it.
 
-```
+```python
 execfile( "/path/to/vertCacheProcedural.py" )
 
 import IECoreMaya

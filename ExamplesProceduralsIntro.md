@@ -15,7 +15,7 @@ This is a colon-delimited path list and under each path the Procedurals must be 
 `<PATH>/<PROCEDURAL>/<PROCEDURAL>-<VERSION>.py`
 
 For example: 
-```
+```python
 myProcedurals/
 |-- cubeProcedural
 |   `-- cubeProcedural-1.py
@@ -30,7 +30,7 @@ myProcedurals/
 
 Nesting is also possible:
 
-```
+```python
 myProcedurals/
 |-- categoryA
 |   `-- procA
@@ -48,14 +48,14 @@ myProcedurals/
 ## Rendering Procedurals
 ##### Maya
 Make sure you have the *ieCore plugin* loaded. You can instantiate an *ieProceduralHolder * node and initialise it with a procedural using the following python. In this example we use _sphereProcedural-1_. 
-```
+```python
 import IECoreMaya
 IECoreMaya.FnProceduralHolder.create( "cortex_sphere", "sphereProcedural", 1 )
 ```
 ![SimpleProceduralExample.jpg](images/SimpleProceduralExample.jpg)
 ##### Houdini
 Like maya, you can instantiate an *ieProceduralHolder* (a SOP in this case) and initialise it with a procedural using the following python.
-```
+```python
 import IECoreHoudini
 IECoreHoudini.FnProceduralHolder.create( "cortex_sphere", "sphereProcedural", 1 )
 ```
@@ -66,7 +66,7 @@ Or you can just create it from the node tab-menu in the sop context.
 ##### 3Delight
 
 Rendering requires the procedural and it's parameters being injected into the rib. For the above example that would be something like this: 
-```
+```python
 ArchiveBegin "|cortex_sphere|cortex_sphereShape"  # {
   # |cortex_sphere|cortex_sphereShape
 

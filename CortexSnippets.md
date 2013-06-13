@@ -5,7 +5,7 @@ I had this problem were I had to assign per-vertex primitive variable to differe
 
 So I've wrote this snippet to identify all the meshes in a merged mesh by splitting the  faces of the mesh in groups were the faces share the same vertices. 
 
-```
+```python
 import maya.cmds as m
 import IECore
 import IECoreMaya

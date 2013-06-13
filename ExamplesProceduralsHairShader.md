@@ -19,7 +19,7 @@ and set *$CORTEX_POINTDISTRIBUTION_TILESET* accordingly, if you haven't already 
 
 ## Code
 
-```
+```python
 
 from __future__ import with_statement
 
@@ -357,7 +357,7 @@ class ShadedFurExample( ParameterisedProcedural ) :
 
 You can create an instance of this procedural by pasting the above into the Maya Script Editor, and running:
 
-```
+```python
 import IECoreMaya
 import maya.cmds
 

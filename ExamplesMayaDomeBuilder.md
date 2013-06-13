@@ -9,7 +9,7 @@ This code example creates a dome of spotlights in maya, distributed according to
 
 Either cut and paste the code below directly into the maya script editor, or save it to a file and run it with execfile(). When executed it pops up a window which controls the creation of the dome.
 
-```
+```python
 import IECore
 import IECoreMaya
 import maya.cmds

@@ -4,7 +4,7 @@
 This example loads a sequence of attribute cache files from disk and uses linear interpolation to extract sub-frame versions of the cached attributes. Here we extract the 'our_attribute' attribute from the 'our_object' object. 
 
 ## Code
-```
+```python
  from IECore import *
  
  ic = InterpolatedCache( "test.####.fio", 1.0,

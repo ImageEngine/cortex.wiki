@@ -5,7 +5,7 @@ This example creates a !CompoundObject, assigns some data to it and then saves t
 Provided the data contained within a !CompoundObject is interpolatable itself, then using an !InterpolatedCache object to read the object back in will give the expected, interpolated, !CompoundObject. 
 
 ## Code
-```
+```python
  #include <OpenEXR/ImathVec.h>;
  
  #include <IECore/CompoundObject.h>;
@@ -50,7 +50,7 @@ Provided the data contained within a !CompoundObject is interpolatable itself, t
 ```
 
 ## Compile
-```
+```python
   g++ -o CompoundObjectExample \
  	 -I$CORTEX_ROOT/include \
  	 -I$BOOST_ROOT/include/boost-1_38 \

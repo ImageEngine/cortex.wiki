@@ -12,7 +12,7 @@ _renderman_
 Motion blur is defined in a very similar fashion to !RenderMan. First we call `motionBegin()` with a list of time samples. You can have as many motion samples as your renderer will allow. For each time sample we then inject a transformation matrix. We finish by calling `motionEnd()`. Remember not to inject anything but transformation matrices (one per sample) between `motionBegin()` and `motionEnd()`. Be sure not to mix up deformation blur and transformation blur samples between the same `motionBegin()` and `motionEnd()` statements. 
 
 In general the code will look like: 
-```
+```python
 renderer.motionBegin( [ sample1, sample2, ... ] )
 renderer.concatTransform( matrix1 )
 renderer.concatTransform( matrix2 )
@@ -25,7 +25,7 @@ geometry.render( renderer )
 *Note:* In this example OpenGL will render all the samples simultaneously. Refer to the [ExamplesProceduralsRenderingModes RenderMode] example for code that can differentiate based on which renderer is currently rendering. 
 
 ## Code
-```
+```python
  #=====
  # Transformation Blur
  #

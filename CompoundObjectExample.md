@@ -7,7 +7,7 @@ The `CompoundObject` class provides string-keyed storage of Cortex objects with 
 
 ### Storing data on `CompoundObjects`
 Here we store a single int and an array of floats in a `CompoundObject`.
-```
+```python
 from IECore import *
 
 single_number = IntData( 123 )
@@ -24,7 +24,7 @@ object2 = Reader.create( "test.cob" ).read()
 ```
 ### Hierarchies of `CompoundObjects`
 We can also store `CompoundObjects` within `CompoundObjects`, allowing us to create hierarchical data.
-```
+```python
 from IECore import *
 
 child = CompoundObject()
@@ -40,7 +40,7 @@ copied_object = Reader.create("test.cob").read()
 
 ### Storing an array of `CompoundObjects`
 We are using the `ObjectVector` class to work with arrays of `CompoundObjects`. Note that each entry in the array could have a different structure.
-```
+```python
 import IECore
  
 objvec = IECore.ObjectVector()
@@ -63,7 +63,7 @@ for x in range(0,len(copied_objvec)):
 
 ```
 which yields 
-```
+```python
  IECore.CompoundObject({'id':IECore.IntData( 0 ),'name':IECore.StringData( "bob_0" )})
  IECore.CompoundObject({'id':IECore.IntData( 1 ),'name':IECore.StringData( "bob_1" )})
  IECore.CompoundObject({'id':IECore.IntData( 2 ),'name':IECore.StringData( "bob_2" )})

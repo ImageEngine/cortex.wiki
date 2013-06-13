@@ -1,7 +1,7 @@
 
 This simple example demonstrates the export of animation to a vertex cache using cortex. It can be used to generate vertex caches which can be used with the AnimatedProceduralExample. It shows how to use the !FileSequence and !AttributeCache classes as well as how to convert maya objects to cortex objects.
 
-```
+```python
 import os
 
 import maya.cmds

@@ -9,7 +9,7 @@ Based on _"An efficient representation for irradiance environment maps."_ by Ram
 
 The code below requires changing the the input and output images files.
 
-```
+```python
 import IECore
 
 convolve = IECore.ImageConvolveOp()

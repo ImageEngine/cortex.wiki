@@ -5,7 +5,7 @@
 This example shows you how to quickly create a *Cortex Procedural SOP* using a python function and associate it with a Cortex Procedural. You must have your procedurals installed as detailed [ExamplesProceduralsIntro here]. 
 
 ## Usage
-```
+```python
 IECoreHoudini.FnProceduralHolder.create(obj_name, procedural_type, procedural_version)
 ```
   * The first arg is the *string* name of the Houdini geometry OBJ that contains the ieProceduralHolder SOP. 
@@ -13,7 +13,7 @@ IECoreHoudini.FnProceduralHolder.create(obj_name, procedural_type, procedural_ve
   * The third arg is the *integer* version of the procedural to load.
 
 ## Code
-```
+```python
  import IECoreHoudini
  IECoreHoudini.FnProceduralHolder.create( "myObjectName", "myProcedural", 1 )
 ```

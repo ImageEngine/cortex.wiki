@@ -5,7 +5,7 @@ This example pulls together the ExamplesMayaMeshExport and the ExamplesMayaVertC
 
 This code implements the procedural. It should be saved in a file called vertCacheProcedural.py.
 
-```
+```python
 
 from __future__ import with_statement
 
@@ -166,7 +166,7 @@ IECore.registerRunTimeTyped( vertCacheProcedural )
 
 You can see test the procedural in maya quite easily using the following code to create a node to hold it.
 
-```
+```python
 execfile( "/path/to/vertCacheProcedural.py" )
 
 import IECoreMaya

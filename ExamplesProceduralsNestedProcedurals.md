@@ -11,7 +11,7 @@ _opengl_
 _renderman_
 
 ## Code
-```
+```python
 
 from IECore import *
 
@@ -32,7 +32,7 @@ class nestedChild(ParameterisedProcedural) :
 registerRunTimeTyped( nestedChild )
 ```
 -----
-```
+```python
 
 from IECore import *
 from random import *

@@ -7,7 +7,7 @@ By default the OpenGL preview display for a procedural uses a simple facing rati
 
 The heavily commented code below provides a simple example of applying diffuse shading to a sphere, such that it interacts with the lights in the Maya viewport.
 
-```
+```python
 import IECore
 
 

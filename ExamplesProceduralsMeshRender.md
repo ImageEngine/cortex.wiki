@@ -11,7 +11,7 @@ _renderman_
 
 ## Code
 
-```
+```python
 
 from IECore import * 
 

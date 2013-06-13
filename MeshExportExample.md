@@ -1,7 +1,7 @@
 
 Exporting meshes from maya into the custom cortex format is pretty straightforward.
 
-```
+```python
 import os
 
 import maya.cmds

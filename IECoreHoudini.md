@@ -20,7 +20,7 @@ First, make sure you have a working installation of *Cortex v5* from the *trunk*
 ### Building with SCons
 
 You can build using:
-```
+```python
 % scons OPTIONS=/path/to/my/options
 ```
 
@@ -38,7 +38,7 @@ The __scons install__ target will install the Houdini components into suitable l
 
 Houdini passes a lot of flags to the compiler when building dsos. The easiest way to find these out is to do a dummy build with Houdini's _hcustom_ tool. 
 
-```
+```python
 % touch test.cpp
 % hcustom -t -e -i /tmp test.cpp
 g++ -DVERSION=\"10.0.554\" -DDLLEXPORT= -D_GNU_SOURCE -DLINUX -DAMD64 -m64 -fPIC 
@@ -52,7 +52,7 @@ g++ -DVERSION=\"10.0.554\" -DDLLEXPORT= -D_GNU_SOURCE -DLINUX -DAMD64 -m64 -fPIC
 ### Testing
 
 Run the unit tests from the *IECoreHoudini* root using Houdini's _hython_ command-line interpreter. 
-```
+```python
  % hython test/All.py
 ```
 *Note:* some of the tests may print "Render failed." when executing. This is a known problem with executing the render callback outside the gui and not a test fail. 
@@ -83,7 +83,7 @@ We can also create a parameterised procedural and associate it with a *Cortex Pr
 
 In this example we create an instance of the *sphereProcedural* procedural and assign it to an *ieProceduralHolder* SOP.
 
-```
+```python
 import IECore, IECoreHoudini
 geo = hou.node("/obj").createNode("geo", run_init_scripts=False)
 cortex_proc = geo.createNode( "ieProceduralHolder" )
@@ -93,7 +93,7 @@ fn.setParameterised( some_procedural )
 ```
 
 There is also a short-hand for this... 
-```
+```python
 import IECoreHoudini
 IECoreHoudini.FnProceduralHolder.create("cortex_sphere", "sphereProcedural", 1 )
 ```
@@ -144,7 +144,7 @@ Currently unsupported parameter types are:
  * *hidden* (`BoolData`) - this can be used to hide a parameter from the interface. the parameter still exists and evaluates as usual but is 'invisible' in Houdini terms. Defaults to False.
 
 For example, here is a `V3iParameter` with a label which will not update the gui when it is modified:
-```
+```python
 V3iParameter(
      name = "v3iparm",
     description = "A v3i parameter",
@@ -164,7 +164,7 @@ This example takes a Scatter SOP (_/obj/geo1/scatter_) and using the converter c
 
 ![cortexHoudini_converter-e1274145524449.jpg](images/cortexHoudini_converter-e1274145524449.jpg)
 
-```
+```python
 import IECoreHoudini
 scatter = hou.node( "/obj/geo1/scatter1" )
 converter = IECoreHoudini.FromHoudiniSopConverter( scatter )

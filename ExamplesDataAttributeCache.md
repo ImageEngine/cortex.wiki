@@ -4,7 +4,7 @@
 This example creates 2 frame sequence of attribute cache files on disk. Each one storing a vector of floats in the notional 'our_object' object under the 'our_attribute' attribute. The concept of objects and attributes are loose when dealing with attribute caches and can be used to assign some context to arbitrary data in a cache. For example, object 'head' and attribute 'P' could be used to describe the point positions of vertices on the head object. 
 
 ## Code
-```
+```python
  from IECore import * 
  f1 = FloatVectorData( [1.0, 2.0, 3.0] )
  f2 = FloatVectorData( [2.0, 4.0, 6.0] )

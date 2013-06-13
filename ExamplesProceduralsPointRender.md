@@ -9,7 +9,7 @@ _opengl_
 _renderman_
 
 ## Code
-```
+```python
 from IECore import * 
 from random import *
 

@@ -21,7 +21,7 @@ and set *$CORTEX_POINTDISTRIBUTION_TILESET* accordingly, if you haven't already 
 
 ## Code
 
-```
+```python
 import IECore
 
 class ShadedHairExample( IECore.ParameterisedProcedural ) :
@@ -348,7 +348,7 @@ class ShadedHairExample( IECore.ParameterisedProcedural ) :
 
 You can create an instance of this procedural by pasting the above into the Maya Script Editor, and running:
 
-```
+```python
 import IECoreMaya
 import maya.cmds
 
@@ -380,7 +380,7 @@ Then create the following structure inside this directory:
   * ./frizz
   * ./frizz/frizz-1.py:
 
-```
+```python
 import IECore
 import random
 
@@ -462,7 +462,7 @@ class frizz( IECore.Parameterised ) :
   * ./gravity
   * ./gravity/gravity-1.py:
 
-```
+```python
 import IECore
 import random
 
@@ -542,7 +542,7 @@ Click on the layer icon for more options.
 
 If you want to experiment writing your own, you simply need the 
 
-```
+```python
 className/className-version.py
 ```
 

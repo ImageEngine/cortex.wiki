@@ -4,7 +4,7 @@ This simple class demonstrates the python coding conventions for Cortex. If this
 
 ## Python Files (.py)
 
-```
+```python
 
 import os, sys
 import traceback

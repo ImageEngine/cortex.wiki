@@ -9,7 +9,7 @@ _opengl_
 _renderman_
 
 ## Code
-```
+```python
  #=====
  # Simple Geometry
  #

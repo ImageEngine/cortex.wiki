@@ -14,7 +14,7 @@ that asks the user where to save the value for the parameter, enforcing that the
 
 You may wish to put this code in one of your in-house modules, or somewhere equally suitable.
 
-```
+```python
 __all__ = []
 
 def __saveParameterValue( parameter, node ) :
@@ -74,7 +74,7 @@ IECoreMaya.ParameterUI.registerPopupMenuCallback( __menuCallback )
 
 Then, for each parameter you wish this to be used on, wherever this parameter is defined, you can do something like this
 
-```
+```python
 IECore.ObjectParameter(
 	name = "geometry",
 	description = "The geometry to render.",
@@ -100,7 +100,7 @@ This allows you to provide a callable with the following signature
 Making Exporter a class instead of just using a curried function becomes more relevent then. 
 You could create something like this should you wish, which adds a text field to the dialog, and stores the text in the header of the resulting file.:
 
-```
+```python
 import maya.cmds
 
 ...

@@ -9,7 +9,7 @@ The Parameterised constructor in Cortex 4 used to take a "name" parameter. This 
 
 ####### Procedurals
 
-```
+```python
 class MyProcedural( IECore.ParameterisedProcedural ) :
 
     def __init__( self ) :
@@ -29,7 +29,7 @@ IECore.registerRunTimeTyped( MyProcedural )
 
 ####### Ops
 
-```
+```python
 
 
 class MyOp( IECore.Op ) :

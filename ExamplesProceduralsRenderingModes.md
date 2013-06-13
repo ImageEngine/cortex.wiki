@@ -10,7 +10,7 @@ _opengl_
 _renderman_
 
 ## Code
-```
+```python
  #=====
  # Render Mode
  #

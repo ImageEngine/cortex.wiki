@@ -4,7 +4,7 @@
 Cortex is not tied to an application and lots of it's functionality can be utilised from a vanilla Python shell. This can be a very useful tool for TDs. 
 
 ## Code
-```
+```python
  $ python2.5
  Python 2.5.2 (r252:60911, Dec  5 2008, 10:21:08)
  [GCC 4.1.2 20071124 (Red Hat 4.1.2-42)] on linux2

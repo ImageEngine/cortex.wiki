@@ -68,12 +68,12 @@ soft min/max for relevant parameters would be great.
 It'd be nice to be able to specify a uiLabel for a parameter, it's really usefull if you need to avoid language keywords in parameter names, or change something to make it more obvious/artist friendly, without breaking compatibility.
 
 Another small thing, but if we could make the call signature for IECoreMaya.Class/ClassVectorParameterUI.registerClassMenuCallback match, so you don't need to write wrapper functions to re-use the code that does the work. At the moment its:
-```
+```python
  callback( menuDefinition, parameter, holderNode ) # Class Parameter
  callback( menuDefinition, classVectorParameter, childParameter, holderNode ) # ClassVectorParameter
 ```
 Which means you end up writing functions like
-```
+```python
 def myCallback( menuDefinition, classVectorParameter, childParameter, holderNode ) :
    ...
 def myCallbackWrapper( menuDefinition, parameter, holderNode ) :
@@ -83,7 +83,7 @@ IECoreMaya.ClassVectorParameterUI.registerClassMenuCallback( myCallback )
 IECoreMaya.ClassParameterUI.registerClassMenuCallback( myCallbackWrapper )
 ```
 It'd be nice to be able to write:
-```
+```python
  myCallback( menuDefinition, parameter, holderNode, classVectorParameter=None ) :
     ...
 IECoreMaya.ClassVectorParameterUI.registerClassMenuCallback( myCallback )

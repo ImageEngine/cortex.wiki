@@ -50,7 +50,7 @@ Provided the data contained within a CompoundObject is interpolatable itself, th
 ```
 
 ## Compile
-```
+```csh
   g++ -o CompoundObjectExample \
  	 -I$CORTEX_ROOT/include \
  	 -I$BOOST_ROOT/include/boost-1_38 \

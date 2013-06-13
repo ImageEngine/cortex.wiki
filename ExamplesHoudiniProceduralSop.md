@@ -1,8 +1,7 @@
-
 ## Overview
 ![Cortexproc_icon.jpg](images/Cortexproc_icon.jpg)
 
-This example shows you how to quickly create a *Cortex Procedural SOP* using a python function and associate it with a Cortex Procedural. You must have your procedurals installed as detailed [ExamplesProceduralsIntro here]. 
+This example shows you how to quickly create a *Cortex Procedural SOP* using a python function and associate it with a Cortex Procedural. You must have your procedurals installed as detailed [here](ExamplesProceduralsIntro). 
 
 ## Usage
 ```python

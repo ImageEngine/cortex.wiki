@@ -1,4 +1,3 @@
-
 ![examples/shadedHairExample.jpg](images/examples/shadedHairExample.jpg)
 
 ## Introduction
@@ -15,7 +14,7 @@ You may need to download:
 
  * http://johanneskopf.de/publications/blue_noise/tilesets/tileset_2048.dat
 
-and set *$CORTEX_POINTDISTRIBUTION_TILESET* accordingly, if you haven't already one so.
+and set **$CORTEX_POINTDISTRIBUTION_TILESET** accordingly, if you haven't already one so.
 
 ## Code
 

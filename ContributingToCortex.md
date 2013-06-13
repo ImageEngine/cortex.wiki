@@ -1,19 +1,18 @@
-
 ## Introduction
 
 We would like to keep it as simple as possible to contribute to Cortex in order to encourage as much participation as possible. However, in order to maintain quality and robustness we ask you to try and adhere to the following guidelines whilst making your submissions.
 
 ### Coding Conventions
 
-We realize that everyone has their own style of coding, but in order to keep the libraries consistent, we're documenting the preferred coding conventions for contributions to Cortex. Please try to follow these guidelines, and if in doubt, don't hesitate to post to the [http://groups.google.com/group/cortexdev cortexdev group].
+We realize that everyone has their own style of coding, but in order to keep the libraries consistent, we're documenting the preferred coding conventions for contributions to Cortex. Please try to follow these guidelines, and if in doubt, don't hesitate to post to the [cortexdev group](http://groups.google.com/group/cortexdev).
 
-Here is a [CppCodingConventions C++ example] and a [PythonCodingConventions Python example] which include syntax, documentation, layout, and class/variable naming conventions. In IECoreMaya we try to use as little mel as possible, but if mel necessary, try to follow the C++ guidelines.
+Here is a [C++ example](CppCodingConventions) and a [Python example](PythonCodingConventions) which include syntax, documentation, layout, and class/variable naming conventions. In IECoreMaya we try to use as little mel as possible, but if mel necessary, try to follow the C++ guidelines.
 
 We apologize in advance for not following our own guidelines to the letter. We will try to commit such layout fixes as we come across them.
 
 ### Bugs
 
-Discuss the bug in the [http://groups.google.com/group/cortexdev cortexdev group], to clarify whether or not the behavior you are experiencing is expected or not, or whether it's already a known issue.
+Discuss the bug in the [cortexdev group](http://groups.google.com/group/cortexdev), to clarify whether or not the behavior you are experiencing is expected or not, or whether it's already a known issue.
 
   * Once a bug has been identified, use the Issue Tracker to log it. 
   * Where possible, submit a Python unit test case that exercises the bug. Name the test file IssueXXXXXTest.py where XXXXX is the Issue ID. Attach the file to the Issue, and a Project Member will integrate it with the test suite.
@@ -21,7 +20,7 @@ Discuss the bug in the [http://groups.google.com/group/cortexdev cortexdev group
 
 ### Patches
 
-Any new major functionality should be first be discussed in the [http://groups.google.com/group/cortexdev cortexdev group], to ensure that it fits within the spirit of the Cortex project. All patches will be considered for inclusion, but you stand a better chance if following the guidelines:
+Any new major functionality should be first be discussed in the [cortexdev group](http://groups.google.com/group/cortexdev), to ensure that it fits within the spirit of the Cortex project. All patches will be considered for inclusion, but you stand a better chance if following the guidelines:
 
   * Do not introduce any new unnecessary dependencies (we already link to Boost, OpenEXR, Free Type, libtiff, libjpeg, Python, Maya, Nuke, OpenGL, etc, etc!)
   * Keep different features, bug fixes, etc, in separate patches. 

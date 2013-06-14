@@ -1,14 +1,15 @@
-
 ## Deformation Blur
 This example injects two different geometries at two different time samples creating deformation blur. 
 
 ![320px-Cookbook_deformBlur_gl.jpg](images/320px-Cookbook_deformBlur_gl.jpg)
+
 _opengl_
 
 ![320px-Cookbook_deformBlur.jpg](images/320px-Cookbook_deformBlur.jpg)
+
 _renderman_
 
-Motion blur is defined in a very similar fashion to !RenderMan. First we call `motionBegin()` with a list of time samples. You can have as many motion samples as your renderer will allow. For each time sample we then inject some geometry. It is important that the topology remain consistent between time samples, otherwise the renderer will complain. We finish by calling `motionEnd()`. Remember not to inject anything but geometry samples between `motionBegin()` and `motionEnd()`. 
+Motion blur is defined in a very similar fashion to RenderMan. First we call `motionBegin()` with a list of time samples. You can have as many motion samples as your renderer will allow. For each time sample we then inject some geometry. It is important that the topology remain consistent between time samples, otherwise the renderer will complain. We finish by calling `motionEnd()`. Remember not to inject anything but geometry samples between `motionBegin()` and `motionEnd()`. 
 
 In general the code will look like: 
 ```python

@@ -1,4 +1,4 @@
-Welcome to the cortex wiki. Alongside the all important information needed to start building cortex this wiki contains a collection of examples demonstrating cortex in action.
+Welcome to the cortex wiki. Alongside the all important information needed to start building cortex, this wiki contains a collection of examples demonstrating cortex in action.
 
 The examples are accessible at all times from the sidebar listing on screen right. Feel free to put together new examples as you delve into using cortex.
 

@@ -1,12 +1,13 @@
-
 ## Using Primitive Variables
 
 This cookbook example demonstrates how to assign a primitive variable to a renderable. It is based very closely on the Points Render cookbook example, but adds an additional Cs primitive variable which shaders can use to colour the points.
 
 ![320px-Cookbook_primvarGL.jpg](images/320px-Cookbook_primvarGL.jpg)
+
 _opengl_
 
 ![320px-Cookbook_primvarRI.jpg](images/320px-Cookbook_primvarRI.jpg)
+
 _renderman_
 
 ## Code

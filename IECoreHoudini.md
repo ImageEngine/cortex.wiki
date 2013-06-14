@@ -63,17 +63,20 @@ Run the unit tests from the **IECoreHoudini** root using Houdini's _hython_ comm
 By default, when a **Cortex Procedural** is dropped it has no parameterised procedural associated with it. 
 
 ![cortexHoudini_operror-e1274145048691.jpg](images/cortexHoudini_operror-e1274145048691.jpg)
-A procedural holder SOP in error because it doesn't have a parameterised procedural associated with it.
+
+*A procedural holder SOP in error because it doesn't have a parameterised procedural associated with it.*
 
 You can pick a procedural from the drop-down on the 'Class' parameter tab to associate it with this node.
 
 ![IECoreHoudini_pamInterface-e1277430114264.jpg](images/IECoreHoudini_pamInterface-e1277430114264.jpg)
-Picking a procedural/version from the interface.
+
+*Picking a procedural/version from the interface.*
 
 When a parameterised procedural is associated with the SOP it will be rendered in the OpenGL viewport and it's parameters will appear on the **Parameters** pane allowing you to interface with the procedural. 
 
 ![cortexHoudini_grab1-e1274144990789.jpg](images/cortexHoudini_grab1-e1274144990789.jpg)
-A parameterised procedural with parameters, previewed in the Houdini viewport.
+
+*A parameterised procedural with parameters, previewed in the Houdini viewport.*
 
 We can also create a parameterised procedural and associate it with a **Cortex Procedural** via Python, using the `IECoreHoudini.FnProceduralHolder()` function set, just like in **IECoreMaya**. The function set simply takes a [hou.Node()](http://www.sidefx.com/docs/houdini10.0/hom/hou/Node) instance at initialisation to specify which SOP to operate on. 
 
@@ -97,14 +100,16 @@ IECoreHoudini.FnProceduralHolder.create("cortex_sphere", "sphereProcedural", 1 )
 You can interact with the procedural geometry in exactly the same way you would a normal Houdini object.
 
 ![cortexHoudini_interactive-e1274145129841.jpg](images/cortexHoudini_interactive-e1274145129841.jpg)
-These are not your everyday spheres - each of them is a separate geometry object containing a ieProceduralHolder node which is rendering the example sphereProcedural - but you can pick and transform them as usual.
+
+*These are not your everyday spheres - each of them is a separate geometry object containing a ieProceduralHolder node which is rendering the example sphereProcedural - but you can pick and transform them as usual.*
 
 OpenGL shading and lighting works as expected.
 
 **NOTE:** there is a known limitation currently, that the material is only applied to the first render primitive rendered by a procedural. 
 
 ![cortexHoudini_material-e1274145409795.jpg](images/cortexHoudini_material-e1274145409795.jpg)
-A Cortex procedural (half-dome) with a Decal material applied and a point light.
+
+*A Cortex procedural (half-dome) with a Decal material applied and a point light.*
 
 ### Parameters
 

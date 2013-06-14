@@ -4,7 +4,7 @@ Cortex offers a huge array of features for VFX and Animation production. The cod
 
 Instead these pages aim to give you a small glimpse of the functionality, introduce you to some of the main concepts and provide examples for common use cases you might encounter in production. Most of these examples are written in Python, using the thinly bound C++ Cortex Api. There are very simple examples as well as more involved setups, just have a look around!
 
-If this has wet your appetite - the best place to learn more about the components of Cortex are its many [test-cases](https://github.com/ImageEngine/cortex/tree/master/test) (which often are easily readable) as well as the [doxygen code documentation](http://opensource.image-engine.com/doc/cortex-7.7.2/).
+If this has whet your appetite - the best place to learn more about the components of Cortex are its many [test-cases](https://github.com/ImageEngine/cortex/tree/master/test) (which often are easily readable) as well as the [doxygen code documentation](http://opensource.image-engine.com/doc/cortex-7.7.2/).
 
 If you are curious about certain aspects of Cortex not covered here, or just want further information, please don't hesitate to post an email to the [developer discussion list](http://groups.google.com/group/cortexdev). 
 

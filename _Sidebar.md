@@ -1,5 +1,6 @@
 ### Examples
- * [[Introduction]](ExamplesIntroduction)
+ * [Introduction](ExamplesIntroduction)
+ * [[ExamplesIntroduction]]
  * General Functionality
    * Data Handling
      * [Creating an AttributeCache](ExamplesDataAttributeCache)

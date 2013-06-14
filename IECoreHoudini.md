@@ -1,7 +1,6 @@
-
 ## Introduction
 
-*IECoreHoudini* provides an interface for working with *Cortex* within SideFX's *Houdini*. 
+**IECoreHoudini** provides an interface for working with **Cortex** within SideFX's **Houdini**. 
 
  * Parameterised Procedurals evaluation & preview in SOPs. 
  * Interactive pick & transform. 
@@ -9,18 +8,18 @@
  * Converter for translating SOP geometry into Cortex primitives. 
  * Utility HDAs for working with Cortex in Houdini.
 
-*NOTE:* this is an early release of code. You have been warned. 
+**NOTE:** this is an early release of code. You have been warned. 
 
 ## Building/Installation
 
 ### Dependencies
 
-First, make sure you have a working installation of *Cortex v5* from the *trunk*. You will need at least *r3393*. It must be built against *Python 2.5* and *Boost 1.33.1* to work correctly with *Houdini 10.0*. 
+First, make sure you have a working installation of **Cortex v5** from the trunk. You will need at least **r3393**. It must be built against **Python 2.5** and **Boost 1.33.1** to work correctly with **Houdini 10.0**. 
 
 ### Building with SCons
 
 You can build using:
-```python
+```csh
 % scons OPTIONS=/path/to/my/options
 ```
 
@@ -38,7 +37,7 @@ The __scons install__ target will install the Houdini components into suitable l
 
 Houdini passes a lot of flags to the compiler when building dsos. The easiest way to find these out is to do a dummy build with Houdini's _hcustom_ tool. 
 
-```python
+```csh
 % touch test.cpp
 % hcustom -t -e -i /tmp test.cpp
 g++ -DVERSION=\"10.0.554\" -DDLLEXPORT= -D_GNU_SOURCE -DLINUX -DAMD64 -m64 -fPIC 
@@ -51,37 +50,34 @@ g++ -DVERSION=\"10.0.554\" -DDLLEXPORT= -D_GNU_SOURCE -DLINUX -DAMD64 -m64 -fPIC
 
 ### Testing
 
-Run the unit tests from the *IECoreHoudini* root using Houdini's _hython_ command-line interpreter. 
-```python
+Run the unit tests from the **IECoreHoudini** root using Houdini's _hython_ command-line interpreter. 
+```none
  % hython test/All.py
 ```
-*Note:* some of the tests may print "Render failed." when executing. This is a known problem with executing the render callback outside the gui and not a test fail. 
+**Note:** some of the tests may print "Render failed." when executing. This is a known problem with executing the render callback outside the gui and not a test fail. 
 
 ## Procedurals
 
-*IECoreHoudini* defines a SOP node for holding Procedurals. This is under the tab menu as *Cortex Procedural* (node type is *ieProceduralHolder*).
+**IECoreHoudini** defines a SOP node for holding Procedurals. This is under the tab menu as **Cortex Procedural** (node type is **ieProceduralHolder**).
 
-By default, when a *Cortex Procedural* is dropped it has no parameterised procedural associated with it. 
+By default, when a **Cortex Procedural** is dropped it has no parameterised procedural associated with it. 
 
 ![cortexHoudini_operror-e1274145048691.jpg](images/cortexHoudini_operror-e1274145048691.jpg)
-
-^A procedural holder SOP in error because it doesn't have a parameterised procedural associated with it.^
+A procedural holder SOP in error because it doesn't have a parameterised procedural associated with it.
 
 You can pick a procedural from the drop-down on the 'Class' parameter tab to associate it with this node.
 
 ![IECoreHoudini_pamInterface-e1277430114264.jpg](images/IECoreHoudini_pamInterface-e1277430114264.jpg)
+Picking a procedural/version from the interface.
 
-^Picking a procedural/version from the interface.^
-
-When a parameterised procedural is associated with the SOP it will be rendered in the OpenGL viewport and it's parameters will appear on the *Parameters* pane allowing you to interface with the procedural. 
+When a parameterised procedural is associated with the SOP it will be rendered in the OpenGL viewport and it's parameters will appear on the **Parameters** pane allowing you to interface with the procedural. 
 
 ![cortexHoudini_grab1-e1274144990789.jpg](images/cortexHoudini_grab1-e1274144990789.jpg)
+A parameterised procedural with parameters, previewed in the Houdini viewport.
 
-^A parameterised procedural with parameters, previewed in the Houdini viewport.^
+We can also create a parameterised procedural and associate it with a **Cortex Procedural** via Python, using the `IECoreHoudini.FnProceduralHolder()` function set, just like in **IECoreMaya**. The function set simply takes a [hou.Node()](http://www.sidefx.com/docs/houdini10.0/hom/hou/Node) instance at initialisation to specify which SOP to operate on. 
 
-We can also create a parameterised procedural and associate it with a *Cortex Procedural* via Python, using the `IECoreHoudini.FnProceduralHolder()` function set, just like in *IECoreMaya*. The function set simply takes a [http://www.sidefx.com/docs/houdini10.0/hom/hou/Node hou.Node()] instance at initialisation to specify which SOP to operate on. 
-
-In this example we create an instance of the *sphereProcedural* procedural and assign it to an *ieProceduralHolder* SOP.
+In this example we create an instance of the **sphereProcedural** procedural and assign it to an **ieProceduralHolder** SOP.
 
 ```python
 import IECore, IECoreHoudini
@@ -101,16 +97,14 @@ IECoreHoudini.FnProceduralHolder.create("cortex_sphere", "sphereProcedural", 1 )
 You can interact with the procedural geometry in exactly the same way you would a normal Houdini object.
 
 ![cortexHoudini_interactive-e1274145129841.jpg](images/cortexHoudini_interactive-e1274145129841.jpg)
-
-^These are not your everyday spheres - each of them is a separate geometry object containing a ieProceduralHolder node which is rendering the example sphereProcedural - but you can pick and transform them as usual.^
+These are not your everyday spheres - each of them is a separate geometry object containing a ieProceduralHolder node which is rendering the example sphereProcedural - but you can pick and transform them as usual.
 
 OpenGL shading and lighting works as expected.
 
-*NOTE:* there is a known limitation currently, that the material is only applied to the first render primitive rendered by a procedural. 
+**NOTE:** there is a known limitation currently, that the material is only applied to the first render primitive rendered by a procedural. 
 
 ![cortexHoudini_material-e1274145409795.jpg](images/cortexHoudini_material-e1274145409795.jpg)
-
-^A Cortex procedural (half-dome) with a Decal material applied and a point light.^
+A Cortex procedural (half-dome) with a Decal material applied and a point light.
 
 ### Parameters
 
@@ -135,13 +129,13 @@ Currently unsupported parameter types are:
  * `Compound` 
  * `FrameList` 
 
-*NOTE:* Presets are also not currently supported. 
+**NOTE:** Presets are also not currently supported. 
 
-*IECoreHoudini* can modify behaviour/appearance based on some optional parameter _userData_ entries. 
+**IECoreHoudini** can modify behaviour/appearance based on some optional parameter _userData_ entries. 
 
- * *label* (`StringData`) - the parameter label in Houdini. Defaults to using a pretty-formatted version of the parameter's name. 
- * *gui_update* (`BoolData`) - whether this parameter will force a gui update. Defaults to True.
- * *hidden* (`BoolData`) - this can be used to hide a parameter from the interface. the parameter still exists and evaluates as usual but is 'invisible' in Houdini terms. Defaults to False.
+ * **label** (`StringData`) - the parameter label in Houdini. Defaults to using a pretty-formatted version of the parameter's name. 
+ * **gui_update** (`BoolData`) - whether this parameter will force a gui update. Defaults to True.
+ * **hidden** (`BoolData`) - this can be used to hide a parameter from the interface. the parameter still exists and evaluates as usual but is 'invisible' in Houdini terms. Defaults to False.
 
 For example, here is a `V3iParameter` with a label which will not update the gui when it is modified:
 ```python
@@ -173,10 +167,10 @@ cortex_points = converter.convert()
 
 ## Utility HDAs
 
-There are a couple of digital assets included with *IECoreHoudini* to make life a little bit easier. 
+There are a couple of digital assets included with **IECoreHoudini** to make life a little bit easier. 
 
 ### Cortex Rman Inject
-This is a geometry SHOP for injecting a Cortex Procedural into a render via Soho's RIB generation. It wraps up the native Renderman Delayed Load geometry SHOP and adds some extra controls for specifying alternative bounds and adding extra procedural arguments.
+This is a geometry SHOP for injecting a Cortex Procedural into a render via Soho's RIB generation. It wraps up the native RenderMan Delayed Load geometry SHOP and adds some extra controls for specifying alternative bounds and adding extra procedural arguments.
 
 ![cortexHoudini_render-e1274145571327.jpg](images/cortexHoudini_render-e1274145571327.jpg)
 

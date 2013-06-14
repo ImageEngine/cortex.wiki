@@ -96,7 +96,7 @@ It'd be good to separate out the 'label' from the 'control' in all parameter UIs
 
 ### Misc Other Stuff
 
-!ColorTransformOp and !ColorSpaceTransformOp are pretty confusing - can they be consolidated into one? At what point do we let OpenColorIO do all this for us?
+ColorTransformOp and !olorSpaceTransformOp are pretty confusing - can they be consolidated into one? At what point do we let OpenColorIO do all this for us?
 
 Use GCC visibility stuff to reduce binary sizes and linking times (http://gcc.gnu.org/wiki/Visibility). We tried this before but there were some issues - need to get Mark's input as to what they were.
 

@@ -8,11 +8,6 @@
 
 ***
 
-* [[Cortex5Changes]]
-* [[Cortex5Porting]]
-
-***
-
 * [[ExamplesIntroduction]]
 * [[CortexSnippets]]
 

@@ -1,4 +1,4 @@
-[[_TOC_]]
+
 ## Introduction
 
 **IECoreHoudini** provides an interface for working with **Cortex** within SideFX's **Houdini**. 

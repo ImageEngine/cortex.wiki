@@ -1,7 +1,6 @@
+### SeExpr support
 
-### !SeExpr support
-
-It would be great to be have a simple !SeExpr wrapper in cortex, making it super easy to apply !SeExpr to !VectorData. I wonder if it might be even better to have generic python bindings for !SeExpr, and make !VectorData support a buffer protocol that allows it to work with it? That way cortex doesn't get yet another dependency, and we get to use the buffer protocol stuff with other things.
+It would be great to be have a simple SeExpr wrapper in cortex, making it super easy to apply SeExpr to VectorData. I wonder if it might be even better to have generic python bindings for SeExpr, and make VectorData support a buffer protocol that allows it to work with it? That way cortex doesn't get yet another dependency, and we get to use the buffer protocol stuff with other things.
 
 ### IO improvements
 
@@ -9,23 +8,23 @@ FileIndexedIO has less than ideal performance when opening very large files, as 
 
 ### Data improvements
 
-We might like to introduce some sort of native support for !IndexedData.
+We might like to introduce some sort of native support for IndexedData.
 
-It might also be interesting to provide simple methods for getting threadsafe access to !TypedData::readable() and !TypedData::writable(). These could allow multiple concurrent readers but only a single writer.
+It might also be interesting to provide simple methods for getting threadsafe access to TypedData::readable() and TypedData::writable(). These could allow multiple concurrent readers but only a single writer.
 
-We might like to introduce specialized !PointVectorData, !NormalVectorData, and !VectorVectorData (although the last name is terribly confusing...) to distinguish between the various data that is all currently stored as !V3fVectorData.
+We might like to introduce specialized PointVectorData, NormalVectorData, and VectorVectorData (although the last name is terribly confusing...) to distinguish between the various data that is all currently stored as V3fVectorData.
 
 ### Parameter improvements
 
-It'd be very useful to have a standard way of knowing when a Parameter value has changed. We currently do this manually using the slightly ugly updateCount mechanism which is only implemented in IECoreMaya. It might be great to have a Parameter::hash() method which gives a (kindof) unique hash for the current value. How we would quickly come up with reasonable hashes for very large Objects like !MeshPrimitives could be a tricky question however. Perhaps there might be a good case for it being the responsibility of the host to compute the hash?
+It'd be very useful to have a standard way of knowing when a Parameter value has changed. We currently do this manually using the slightly ugly updateCount mechanism which is only implemented in IECoreMaya. It might be great to have a Parameter::hash() method which gives a (kindof) unique hash for the current value. How we would quickly come up with reasonable hashes for very large Objects like MeshPrimitives could be a tricky question however. Perhaps there might be a good case for it being the responsibility of the host to compute the hash?
 
 We could do with being able to serialise parameters in python using repr().
 
 ### Op improvements
 
-It'd be great to be able to pass arguments to Op::operate() (and similar methods elsewhere), so that a single Op instance could easily be used with multiple sets of arguments, each in a different thread. This is motivated by the todo in IECore/!CachedReader.cpp, and also earlier questions about the overhead of instantiating multiple identical ops in the same process. 
+It'd be great to be able to pass arguments to Op::operate() (and similar methods elsewhere), so that a single Op instance could easily be used with multiple sets of arguments, each in a different thread. This is motivated by the todo in IECore/CachedReader.cpp, and also earlier questions about the overhead of instantiating multiple identical ops in the same process. 
 
-Another particularly useful possibility this introduces could be the ability to pass !LayeredDict and !SubstitutedDict style argument lists to C++ ops. We currently do this for procedurals in python and it's invaluable but we hit problems when we need to pass such arguments to C++. We could maybe achieve this by having some sort of !CompoundObjectInterface in C++, which defines a minimal API for getting parameter values.
+Another particularly useful possibility this introduces could be the ability to pass LayeredDict and SubstitutedDict style argument lists to C++ ops. We currently do this for procedurals in python and it's invaluable but we hit problems when we need to pass such arguments to C++. We could maybe achieve this by having some sort of CompoundObjectInterface in C++, which defines a minimal API for getting parameter values.
 
 One implication of this is that Ops really really have to stop cheating and getting their values from the parameters rather than from the operands passed to doOperation().
 
@@ -35,11 +34,11 @@ We should revisit the ongoing argument we have internally about whether a render
 
 ### IECoreHoudini improvements
 
-It'd be great to move IECoreHoudini out of contrib and have it as a standard part of cortex. We might want to make minor adjustments so it conforms more closely to the cortex coding conventions, and also perhaps standardise a !ParameterisedHolder api between IECoreMaya and IECoreHoudini.
+It'd be great to move IECoreHoudini out of contrib and have it as a standard part of cortex. We might want to make minor adjustments so it conforms more closely to the cortex coding conventions, and also perhaps standardise a ParameterisedHolder api between IECoreMaya and IECoreHoudini.
 
 ### IECoreNuke improvements
 
-It'd be great to see a !ToCoreConverter which takes a Nuke node and returns an !ImagePrimitive directly. Currently we render to temp files and then reread them which is a little ugly and inefficient.
+It'd be great to see a ToCoreConverter which takes a Nuke node and returns an ImagePrimitive directly. Currently we render to temp files and then reread them which is a little ugly and inefficient.
 
 ### OIIO Support (carsten.kolve)
 This is really more a discussion item than a soid aim. OIIO has made a lot of progress in the last year and now has support for nearly all of the relevant image formats, including exr, dpx and cin. If it was used as a backend to the ImagePrimitive, one could potentially benefit from a whole lot of active development on the project.
@@ -113,9 +112,9 @@ Turn the unit tests into python modules which can be installed along with the ot
 
 Add python bindings for boost::signal.
 
-Fix !OverSamplesCalculator and do todos in !InterpolatedCache.
+Fix OverSamplesCalculator and do todos in !InterpolatedCache.
 
-Fix IECore.!ConfigLoader so we don't need to put all the import statements we need inside the functions we need them in.
+Fix IECore.ConfigLoader so we don't need to put all the import statements we need inside the functions we need them in.
 
 Make Renderer::coordinateSystem() be scoped by Renderer::attributeBegin() and Renderer::attributeEnd(). Consider adjusting Group::render to keep it useful for coordinate systems, or adding a setTransform() method to the CoordinateSystem class.
 

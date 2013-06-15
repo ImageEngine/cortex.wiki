@@ -8,7 +8,7 @@ If you encounter problems with this process please raise them on the [cortex dev
  
 If the SCons build tool is not available on your system it should be downloaded and installed from http://www.scons.org. You will need at least version 0.97.
 
-You will also need the [OpenEXR](http://www.openexr.org), [boots](http://www.boost.org), and [tbb](http://www.threadingbuildingblocks.org) libraries. Internally at Image Engine we currently use OpenEXR 1.6.1, boost 1.42.0, and tbb 2.2.
+You will also need the [OpenEXR](http://www.openexr.org), [boost](http://www.boost.org), and [tbb](http://www.threadingbuildingblocks.org) libraries. Internally at Image Engine we currently use OpenEXR 1.6.1, boost 1.42.0, and tbb 2.2.
 
 Finally, you'll need at least Python version 2.4. This is preinstalled on many systems, but you may wish to download and install a version from http://www.python.org/download. Image Engine is currently using both Python 2.5 and 2.6.
 

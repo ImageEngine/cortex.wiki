@@ -5,7 +5,7 @@ Procedurals can be written in either Python or C++, but for this introduction we
 
 ## Installing Procedurals
 
-The trick to getting procedurals to render seamlessly is where they're installed. The environment variable which Cortex's ClassLoader class uses to find and Procedurals is:
+The trick to getting procedurals to render seamlessly is where they're installed. The environment variable which Cortex's ClassLoader class uses to find Procedurals is:
 
 `$IECORE_PROCEDURAL_PATHS`
 

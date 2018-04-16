@@ -8,11 +8,11 @@ This simple class demonstrates the C++ coding conventions for Cortex. If this cl
 // License with appropriate Copyright date range and contributor credits
 
 
-// #include system headers using < >
+// #include local headers using " "
 
 // #include external headers using " "
 
-// #include local headers using " "
+// #include system headers using < >
 
 // Do not include any unnecessary headers
 

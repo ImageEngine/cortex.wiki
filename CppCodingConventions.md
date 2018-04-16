@@ -89,11 +89,11 @@ class Logging
 ```c++
 // License with appropriate Copyright date range and contributor credits
 
-// #include system headers using < >
+// #include local headers using " "
 
 // #include external headers using " "
 
-// #include local headers using " "
+// #include system headers using < >
 
 // Do not include any unnecessary headers
 

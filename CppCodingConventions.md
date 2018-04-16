@@ -114,7 +114,7 @@ Logging::~Logging()
 bool Logging::logMessage( LogLevel someLevel, const std::string &msg )
 {
 	// Code blocks have the "{" brackets on seperate lines to the block definition.	
-	if ( someLevel > m_level )
+	if( someLevel > m_level )
 	{
 		/// \todo This is how to mark changes that need to take place at some point
 		/// in the future. Do not commit test/broken code that is commented out. Instead
